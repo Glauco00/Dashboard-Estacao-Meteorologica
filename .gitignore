@@ -1,0 +1,34 @@
+# Node (raiz)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Vite / build
+dist/
+dist-ssr/
+.build/
+out/
+
+# Ambiente / segredos
+.env
+.env.local
+.env.*.local
+
+# Banco local (SQLite)
+*.sqlite
+database.sqlite
+
+# Logs
+logs/
+*.log
+
+# Editor / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Outros
+*.local

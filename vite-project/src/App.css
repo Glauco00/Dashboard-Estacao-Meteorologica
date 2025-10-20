@@ -1,0 +1,243 @@
+body {
+  background: #f7f9fa;
+}
+
+#root {
+  max-width: 1000px;
+  margin: 3rem auto;
+  padding: 2rem;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 8px 32px rgba(44, 62, 80, 0.12);
+}
+
+.dashboard-bg {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  min-height: 100vh;
+  padding: 0;
+}
+
+.dashboard-title {
+  font-size: 2.3rem;
+  font-weight: 700;
+  margin-bottom: 2.5rem;
+  color: #247ba0;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+.sensor-card {
+  background: #f6f9fc;
+  border-radius: 10px;
+  padding: 2rem 1.5rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 2px 8px rgba(44, 62, 80, 0.08);
+}
+
+.dashboard-cards {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 2.5rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.dashboard-card {
+  background: linear-gradient(135deg, #f6f9fc 60%, #eaf6fb 100%);
+  border-radius: 14px;
+  box-shadow: 0 4px 16px rgba(44, 62, 80, 0.10);
+  padding: 2rem 1.5rem;
+  min-width: 180px;
+  text-align: center;
+  flex: 1 1 220px;
+  max-width: 320px;
+  margin: 0.5rem 0;
+  transition: box-shadow 0.2s;
+}
+
+.dashboard-card:hover {
+  box-shadow: 0 8px 32px rgba(44, 62, 80, 0.18);
+}
+
+.sensor-label {
+  font-size: 1.1rem;
+  color: #5c677d;
+  margin-bottom: 0.5rem;
+}
+
+.sensor-value {
+  font-size: 2.2rem;
+  font-weight: 600;
+  color: #247ba0;
+  margin-bottom: 1rem;
+}
+
+.dashboard-card-title {
+  color: #5c677d;
+  font-size: 1.1rem;
+  margin-bottom: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+.dashboard-card-value {
+  font-size: 2.7rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  display: block;
+}
+
+.dashboard-card-value.temperatura {
+  color: #ff7043;
+  text-shadow: 0 2px 8px rgba(255,112,67,0.08);
+}
+
+.dashboard-card-value.umidade {
+  color: #42a5f5;
+  text-shadow: 0 2px 8px rgba(66,165,245,0.08);
+}
+
+.dashboard-card div {
+  font-size: 1rem;
+  margin-top: 0.5rem;
+  color: #5c677d;
+}
+
+.dashboard-chart-container {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 2px 12px rgba(44, 62, 80, 0.07);
+  padding: 2rem 1rem;
+  max-width: 100%;
+  margin: 2rem auto;
+  overflow-x: auto;
+  transition: box-shadow 0.2s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.dashboard-chart-title {
+  color: #247ba0;
+  font-size: 1.25rem;
+  margin-bottom: 2.2rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-align: left;
+}
+
+.recharts-default-legend {
+  margin-top: 24px !important;
+  margin-bottom: 8px !important;
+  text-align: center;
+}
+
+.dashboard-chart-container .recharts-default-legend {
+  margin-top: 24px !important;
+  margin-bottom: 8px !important;
+}
+
+.filtros-container {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  align-items: flex-end;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+  padding: 1.2rem 2rem;
+}
+
+.filtro-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  min-width: 180px;
+}
+
+.filtro-item label {
+  font-size: 1rem;
+  color: #247ba0;
+  font-weight: 500;
+  margin-bottom: 0.2rem;
+}
+
+.filtro-item input {
+  padding: 0.5rem 0.8rem;
+  border: 1px solid #cfd8dc;
+  border-radius: 6px;
+  font-size: 1rem;
+  background: #fff;
+  transition: border 0.2s;
+}
+
+.filtro-item input:focus {
+  border: 1.5px solid #247ba0;
+  outline: none;
+}
+
+.filtro-btn {
+  padding: 0.6rem 1.2rem;
+  background: #247ba0;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+  margin-left: 0.5rem;
+  margin-top: 0.3rem;
+}
+
+.filtro-btn:hover {
+  background: #175a7a;
+}
+
+.limpar-btn {
+  background: #e57373;
+  margin-left: 0.5rem;
+}
+
+.limpar-btn:hover {
+  background: #b71c1c;
+}
+
+@media (max-width: 900px) {
+  #root {
+    max-width: 98vw;
+    padding: 1rem;
+  }
+  .dashboard-chart-container {
+    padding: 1rem 0.5rem;
+  }
+}
+
+@media (max-width: 700px) {
+  .dashboard-cards {
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+  }
+  .dashboard-card {
+    max-width: 95vw;
+    width: 100%;
+    padding: 1.2rem 0.7rem;
+  }
+  .dashboard-chart-title {
+    font-size: 1.1rem;
+    text-align: center;
+  }
+}
+
+@media (max-width: 600px) {
+  #root {
+    max-width: 99vw;
+    padding: 0.5rem;
+  }
+  .dashboard-card {
+    padding: 1rem 0.5rem;
+  }
+  .dashboard-chart-container {
+    padding: 0.7rem 0.2rem;
+  }
+}
